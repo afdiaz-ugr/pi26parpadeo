@@ -6,6 +6,8 @@ void setup() {
 
 void loop() {
   // put your main code here, to run repeatedly:
-  while (1) {}
+  while (1) {
+    // comprobar teclado
+  }
 
 }
